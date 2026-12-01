@@ -1,9 +1,11 @@
 # 这是订阅源列表，每行一个订阅地址
 # This is a list of subscription sources, with one subscription address per line
 
+
+https://aa04b6ee90e74e927.app.workbuddy.host/mytv.m3u8?sharecode=M3WH25G73Y
+
 https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u
-https://raw.githubusercontent.com/Guovin/iptv-database/master/result.txt
-https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/merged_output.txt
+
 https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt
 https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整套直播源/l.txt
 https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整套直播源/kk.txt
@@ -36,6 +38,7 @@ https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
 https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 https://tv.iill.top/m3u/Gather
 https://gitee.com/mytv-android/mytvJS/raw/main/js.gitee.m3u
+https://bc.188766.xyz/?ip=&haiwai=true
 
 
 
@@ -47,3 +50,4 @@ https://gitee.com/mytv-android/mytvJS/raw/main/js.gitee.m3u
 https://raw.githubusercontent.com/mytv-android/BRTV-Live-M3U8/refs/heads/main/BRTV.m3u
 https://raw.githubusercontent.com/mytv-android/China-TV-Live-M3U8/refs/heads/main/tv.m3u
 https://gitee.com/mytv-android/mytvJS/raw/main/js.gitee.m3u
+
